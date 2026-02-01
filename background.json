@@ -1,0 +1,11 @@
+{
+  "name": "my-background",
+  "version": 1,
+  "title": {
+    "en": "My Background"
+  },
+  "thumbnail": "https://raw.githubusercontent.com/franciscogatica3939-glitch/Sonolus-pro-background/refs/heads/main/57%20sin%20t%C3%ADtulo.png",
+  "data": {
+    "background": "https://raw.githubusercontent.com/franciscogatica3939-glitch/Sonolus-pro-background/refs/heads/main/57%20sin%20t%C3%ADtulo.png"
+  }
+}
